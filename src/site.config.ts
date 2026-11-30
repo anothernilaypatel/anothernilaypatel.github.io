@@ -336,10 +336,10 @@ export const site = {
    * (src/content/projects/<slug>.mdx); the card links to it once that post is published.
    */
   interests: <{ name: string; blurb: string; post?: string }[]>[
-    { name: 'Coffee', blurb: 'Usually with a coffee in hand.' },
-    { name: 'Jazz', blurb: 'Usually with jazz on.' },
+    { name: 'Coffee', blurb: '' },
+    { name: 'Jazz', blurb: '' },
     { name: 'F1', blurb: '' },
-    { name: 'Coding', blurb: 'Coding.' },
+    { name: 'Coding', blurb: '' },
     { name: 'Poker', blurb: '' },
     { name: 'Golf', blurb: '' },
   ],
