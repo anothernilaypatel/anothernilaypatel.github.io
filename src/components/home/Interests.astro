@@ -28,7 +28,7 @@ const { items, n } = Astro.props;
                 {it.badge && <span class="badge">{it.badge}</span>}
               </div>
               <h3>{it.name}</h3>
-              <p class:list={['int-blurb', { ph: isPlaceholder(it.blurb) }]}>{it.blurb}</p>
+              {it.blurb && <p class:list={['int-blurb', { ph: isPlaceholder(it.blurb) }]}>{it.blurb}</p>}
               <Sparkline seed={it.name} width={300} height={54} class="int-spark draw" />
               {it.href && (
                 <a class="int-link mono" href={it.href}>

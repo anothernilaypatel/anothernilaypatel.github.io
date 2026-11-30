@@ -338,10 +338,10 @@ export const site = {
   interests: <{ name: string; blurb: string; post?: string }[]>[
     { name: 'Coffee', blurb: 'Usually with a coffee in hand.' },
     { name: 'Jazz', blurb: 'Usually with jazz on.' },
-    { name: 'F1', blurb: 'Formula 1.' },
+    { name: 'F1', blurb: '' },
     { name: 'Coding', blurb: 'Coding.' },
-    { name: 'Poker', blurb: 'Poker.' },
-    { name: 'Golf', blurb: 'Golf.' },
+    { name: 'Poker', blurb: '' },
+    { name: 'Golf', blurb: '' },
   ],
 
   /** Contact links, filled from `contact` above. Entries with an empty `href` are hidden. */
